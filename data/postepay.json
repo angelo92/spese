@@ -1,0 +1,858 @@
+[
+  {
+    "date": "2026-06-24T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *d.dellecave 25/06/2026 20.33 Visa Direct Op. 649265",
+    "amount": -15,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-23T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 24/06/2026 13.27 MILANO Op. 648134",
+    "amount": -5.14,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-21T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CARREFOUR 0553 22/06/2026 18.20 MILANO MI Op. 647865",
+    "amount": -6.1,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-17T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay PIZZERIA BELLA NAPOLI 18/06/2026 19.45 MILANO Op. 641750",
+    "amount": -11.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-17T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *NETFLIX 18/06/2026 04.06 4029357733 Op. 648793",
+    "amount": -6.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-16T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce ILIAD ITALIA 17/06/2026 10.40 Roma Op. 643676",
+    "amount": -10,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-16T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 258,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-06-09T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay APPLE.COM/BILL 10/06/2026 18.57 800915904 Op. 648007",
+    "amount": -29.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-06T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSO 07/06/2026 08.08 MILANO Op. 644439",
+    "amount": -14.56,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-06-04T22:00:00.000Z",
+    "desc": "CASHBACK SCONTIPOSTE PER ACQUISTO DI EURO 12,83 DA ENI 02412 IL 30-05-2026",
+    "amount": 0.19,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ENI02412 30/05/2026 11.25 GAGGIANO Op. 648572",
+    "amount": -12.83,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay PRIMARK MILAN FIORDALI 30/05/2026 10.18 ROZZANO MILAN Op. 640356",
+    "amount": -49,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CARNEVALI NADIA 30/05/2026 08.51 MILANO Op. 644194",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-28T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *DISNEYPLUS 29/05/2026 02.27 4029357733 Op. 648111",
+    "amount": -15.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *NETSONS 27/05/2026 20.06 35314369001 Op. 630588",
+    "amount": -28.22,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "Rimborso PAYPAL *NETSONS 27/05/2026 16.50 Op. 634091",
+    "amount": 9.74,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-25T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 26/05/2026 19.38 MILANO Op. 631206",
+    "amount": -2.12,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-23T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MC DONALD' S 24/05/2026 13.37 MILANO Op. 636560",
+    "amount": -12.39,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-22T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CARNEVALI NADIA 23/05/2026 18.57 MILANO Op. 638036",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-22T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay GS ASSAGO 1968 23/05/2026 12.44 Assago Op. 639855",
+    "amount": -12.5,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-21T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay GELATERIA DOLCI STORIE 22/05/2026 23.07 MILANO Op. 639061",
+    "amount": -3.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-21T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MC DONALD' S 22/05/2026 13.44 MILANO Op. 634700",
+    "amount": -13.29,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-21T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay BRICOCENTER MILANO COR 22/05/2026 13.31 MILANO Op. 639144",
+    "amount": -8.95,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-20T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *NETSONS 21/05/2026 20.14 35314369001 Op. 634648",
+    "amount": -10.19,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-20T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *NETSONS 21/05/2026 19.55 0854510052 Op. 636707",
+    "amount": -19.92,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-18T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 19/05/2026 13.23 MILANO Op. 639905",
+    "amount": -5.64,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-18T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CARNEVALI NADIA 19/05/2026 11.17 MILANO Op. 633404",
+    "amount": -15,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-17T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay PIZZERIA BELLA NAPOLI 18/05/2026 13.39 MILANO Op. 631518",
+    "amount": -6,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-16T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay SUMUP *F.C.D. PIOLTEL 17/05/2026 15.41 PIOLTELLO Op. 632263",
+    "amount": -1.1,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-16T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MCDONALD'S 17/05/2026 12.38 PIOLTELLO Op. 635675",
+    "amount": -11.89,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-16T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce ILIAD ITALIA 17/05/2026 08.39 Roma Op. 631148",
+    "amount": -9.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-16T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *NETFLIX 17/05/2026 04.25 4029357733 Op. 634238",
+    "amount": -6.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-15T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-13T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 14/05/2026 13.23 MILANO Op. 637138",
+    "amount": -4.41,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-13T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Blink 14/05/2026 00.21 441158384189 Op. 631983",
+    "amount": -3,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-09T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay McDonalds 38000680 10/05/2026 12.08 MILANO Op. 635631",
+    "amount": -13.6,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-08T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay DropPOS 09/05/2026 09.51 GALATONE Op. 635092",
+    "amount": -10,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-06T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CRAI 07/05/2026 18.53 SANNICOLA Op. 639211",
+    "amount": -4.24,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-04T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce RYANAIR F2F7QG 05/05/2026 20.40 PAYPAL COM Op. 637592",
+    "amount": -19.99,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-04T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CLESS TICKET ATM MILAN 05/05/2026 12.11 MILANO Op. 636638",
+    "amount": -2.2,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-03T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay McDonalds 38000664 04/05/2026 20.41 MILANO Op. 639849",
+    "amount": -13.1,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-03T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay PIZZERIA BELLA NAPOLI 04/05/2026 13.43 MILANO Op. 633777",
+    "amount": -7,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-03T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *TRENITALIAS 04/05/2026 11.06 35314369001 Op. 633507",
+    "amount": -74.5,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-05-03T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-29T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *JUSTEATITAL 30/04/2026 21.05 0236563630 Op. 639173",
+    "amount": -10.3,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-28T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce ILIAD ITALIA 29/04/2026 20.45 Roma Op. 634549",
+    "amount": -10,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-28T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *DISNEYPLUS 29/04/2026 00.57 4029357733 Op. 631007",
+    "amount": -15.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-25T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MISINO ROBERTO DISTRIB 26/04/2026 14.25 MILANO Op. 638844",
+    "amount": -5,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-25T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay SPIGA D ORO 26/04/2026 14.12 MILANO Op. 630537",
+    "amount": -4.1,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-24T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 25/04/2026 13.45 MILANO Op. 632800",
+    "amount": -6.99,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-23T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MC DONALD' S 24/04/2026 13.56 MILANO Op. 635628",
+    "amount": -14.09,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-23T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay BRICOCENTER MILANO COR 24/04/2026 13.40 MILANO Op. 630708",
+    "amount": -3.4,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-21T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *JUSTEATITAL 22/04/2026 22.32 0236563630 Op. 633447",
+    "amount": -10.8,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-20T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *ALIPAY EUR 21/04/2026 20.48 4029357733 Op. 631176",
+    "amount": -21.97,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-18T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 19/04/2026 14.15 MILANO Op. 628545",
+    "amount": -0.58,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-16T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce ILIAD ITALIA 17/04/2026 11.42 Roma Op. 624018",
+    "amount": -9.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-16T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay FREE2MOVE* NR040263411 17/04/2026 02.09 MILANO Op. 620585",
+    "amount": -12.19,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-13T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Blink 14/04/2026 00.50 441158384189 Op. 627750",
+    "amount": -3,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-11T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay McDonalds 38000680 12/04/2026 20.50 MILANO Op. 621140",
+    "amount": -13.6,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-11T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CLESS TICKET ATM MILAN 12/04/2026 09.23 MILANO Op. 628392",
+    "amount": -2.2,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-10T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MCDONALD S DEVELOPMENT 11/04/2026 23.51 MILANO Op. 629644",
+    "amount": -3.59,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-10T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MCDONALD S DEVELOPMENT 11/04/2026 23.15 MILANO Op. 620789",
+    "amount": -11.49,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-09T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay MCD ROMA TERMINI MARSA 10/04/2026 13.35 ROMA Op. 629808",
+    "amount": -12.34,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-08T22:00:00.000Z",
+    "desc": "Rimborso PAYPAL *TRENITALIAS 09/04/2026 09.15 Op. 620158",
+    "amount": 22.2,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-07T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da CATERINA DORIA per rimborso ferro da stiro. Ricarica effettuata da CATERINA DORIA per RIMBORSO FERRO DA STIRO",
+    "amount": 40,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-06T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *TRENITALIAS 07/04/2026 22.14 35314369001 Op. 621811",
+    "amount": -85.9,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-06T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *TRENITALIAS 07/04/2026 22.07 35314369001 Op. 621774",
+    "amount": -142,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-06T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 250,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-05T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CRAI 06/04/2026 10.11 SANNICOLA Op. 625961",
+    "amount": -49.63,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-04T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay G SERV SRL 05/04/2026 01.34 BRINDISI Op. 622651",
+    "amount": -1,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-03T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *ALIPAY EUR 04/04/2026 11.13 4029357733 Op. 623380",
+    "amount": -14.83,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-04-03T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-03T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *CRUNCHYROLL 04/04/2026 10.41 4029357733 Op. 627550",
+    "amount": -5.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-31T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *DISNEYPLUS 01/04/2026 01.10 4029357733 Op. 620685",
+    "amount": -13.08,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-30T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMZN Mktp IT*NB9JL5ZG4 31/03/2026 19.20 AMZN.COM/BILL Op. 627551",
+    "amount": -28.4,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-29T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon.it*NB6WU2434 30/03/2026 21.00 www.amazon.it Op. 623301",
+    "amount": -22.59,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-29T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay Lorenzo Modhair 30/03/2026 12.12 Galatone Op. 625678",
+    "amount": -17,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-29T22:00:00.000Z",
+    "desc": "Pagamento Apple Pay CLESS TICKET ATM MILAN 30/03/2026 10.12 MILANO Op. 624555",
+    "amount": -4.4,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-28T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay PASTICCERIA EUROPA 29/03/2026 20.35 GALATONE Op. 627547",
+    "amount": -26,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-28T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay TABACCHERIA RICCARDI 29/03/2026 19.01 NARDO' Op. 625466",
+    "amount": -10,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-28T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay CAFE' DEL MAR 29/03/2026 18.56 NARDO' Op. 628435",
+    "amount": -12.4,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-28T23:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay AUTOSERVIZI LOCATELLI 28/03/2026 15.12 ORIO AL SERIO Op. 621676",
+    "amount": -24,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay MCDONALD S 28/03/2026 13.22 ROZZANO Op. 621582",
+    "amount": -20.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay LUX BAR ALEMAGNA 28/03/2026 11.38 MILANO Op. 625305",
+    "amount": -3,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay MC DONALD S 28/03/2026 11.03 MILANO Op. 624888",
+    "amount": -3.8,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-26T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 27/03/2026 13.27 MILANO Op. 621956",
+    "amount": -3.7,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-26T23:00:00.000Z",
+    "desc": "CASHBACK SCONTIPOSTE PER ACQUISTO DI EURO 14,46 DA ENI 02465 IL 21-03-2026",
+    "amount": 0.22,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-24T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay PIZZERIA BELLA NAPOLI 25/03/2026 13.31 MILANO Op. 627006",
+    "amount": -6,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-20T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay ENI 02465 21/03/2026 09.52 MILANO Op. 625904",
+    "amount": -14.46,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-19T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay PIZZERIA BELLA NAPOLI 20/03/2026 21.30 MILANO Op. 629518",
+    "amount": -8,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-16T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *ALIPAY EUR 17/03/2026 16.22 35314369001 Op. 625325",
+    "amount": -43.04,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-16T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce ILIAD ITALIA 17/03/2026 08.13 Roma Op. 628618",
+    "amount": -9.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-14T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay AUTOGRILL 0006 15/03/2026 10.45 FIORENZUOLA D Op. 625612",
+    "amount": -13.12,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay STAZIONE ADS IP ARDA O 13/03/2026 16.46 FIORENZUOLA D Op. 617522",
+    "amount": -13.02,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-11T23:00:00.000Z",
+    "desc": "Pagamento POS APPLE.COM/IT 12/03/2026 14.17 848-789-424 Op. 613238",
+    "amount": -54.95,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-11T23:00:00.000Z",
+    "desc": "RICARICA POSTEPAY Da ZIZZARI   ANGELO per spesa. Ricarica effettuata da ANGELO ZIZZARI per SPESA",
+    "amount": 200,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY",
+    "excluded": true
+  },
+  {
+    "date": "2026-03-09T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 10/03/2026 13.22 MILANO Op. 615727",
+    "amount": -5.7,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-09T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *PAG PUB AMM 10/03/2026 08.44 35314369001 Op. 615042",
+    "amount": -43.19,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-07T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay MC DONALD' S 08/03/2026 14.41 MILANO Op. 617163",
+    "amount": -12.89,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-05T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay KFC 06/03/2026 13.01 ROZZANO Op. 612437",
+    "amount": -14.65,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-05T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce PAYPAL *PAGA IN 3 RATE 06/03/2026 10.52 0689386461 Op. 614623",
+    "amount": -18.71,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-04T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay PIZZERIA BELLA NAPOLI 05/03/2026 22.22 MILANO Op. 615129",
+    "amount": -11.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-03-01T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay ESSELUNGA RIPAMONTI 2- 02/03/2026 13.18 MILANO Op. 614484",
+    "amount": -4.22,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY"
+  },
+  {
+    "date": "2026-02-28T23:00:00.000Z",
+    "desc": "Pagamento Apple Pay JustEatItaly 01/03/2026 21.41 MILANO Op. 618161",
+    "amount": -7.3,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY"
+  }
+]

@@ -1,0 +1,698 @@
+[
+  {
+    "date": "2026-06-21T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 22/06/2026 ALLE 17.04 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-20T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 21/06/2026 ALLE 21.48 PAGAMENTO POS",
+    "amount": -33,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-19T22:00:00.000Z",
+    "desc": "RISTORANTE LA COLMA LOCALITA' LA COLMA SNC SORMANO 22030 ITA ESEGUITA IL 20/06/2026 ALLE 16.30 PAGAMENTO POS",
+    "amount": -1.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-19T22:00:00.000Z",
+    "desc": "MCDONALD'S VIALE PREALPI ERBA 22036 ITA ESEGUITA IL 20/06/2026 ALLE 13.03 PAGAMENTO POS",
+    "amount": -11.49,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-17T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 18/06/2026 ALLE 09.57 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-14T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 15/06/2026 ALLE 20.19 PAGAMENTO POS",
+    "amount": -11.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-14T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 15/06/2026 ALLE 16.03 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-14T22:00:00.000Z",
+    "desc": "BAR TABACCHI CARNEVALI BENACO MILANO 20139 ITA ESEGUITA IL 15/06/2026 ALLE 16.03 PAGAMENTO POS",
+    "amount": -2.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-14T22:00:00.000Z",
+    "desc": "San Martino Est MyChef AUTOSTRADA A1 DEL SOLE KM 114,1 PARMA 43122 ITA ESEGUITA IL 15/06/2026 ALLE 05.39 PAGAMENTO POS",
+    "amount": -12.8,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-13T22:00:00.000Z",
+    "desc": "FACULA CORSO ROMA 50 GALLIPOLI 73014 ITA ESEGUITA IL 14/06/2026 ALLE 19.18 PAGAMENTO POS",
+    "amount": -12.9,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-12T22:00:00.000Z",
+    "desc": "BRASSERIE SRL VIA BOVIO SNC GALLIPOLI 73014 ITA ESEGUITA IL 13/06/2026 ALLE 21.47 PAGAMENTO POS",
+    "amount": -51.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-12T22:00:00.000Z",
+    "desc": "PIZZERIA \"LA CHIAZZA\" VIA APPENNINI 34 GALATONE 73044 ITA ESEGUITA IL 13/06/2026 ALLE 19.11 PAGAMENTO POS",
+    "amount": -7.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-11T22:00:00.000Z",
+    "desc": "LAB PERLAGE VIA GENNARO VENTURA SANNICOLA 73017 ITA ESEGUITA IL 12/06/2026 ALLE 20.52 PAGAMENTO POS",
+    "amount": -5,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-11T22:00:00.000Z",
+    "desc": "DISTRIBUTORE MURGE OVE A14 BOLOGNA-TARANTO STAZ BARI 70100 ITA ESEGUITA IL 12/06/2026 ALLE 05.18 PAGAMENTO POS",
+    "amount": -12.9,
+    "category": "Benzina",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-11T22:00:00.000Z",
+    "desc": "AUTOGRILL 0656 A14 KM 3245 ANCONA PESCA TORTORETO 64018 ITA ESEGUITA IL 12/06/2026 ALLE 02.11 PAGAMENTO POS",
+    "amount": -4.5,
+    "category": "Viaggi",
+    "emoji": "✈️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-10T22:00:00.000Z",
+    "desc": "McDonalds 38000680 Corso Lodi. 65 ang. Via Massarani MILANO 20135 ITA ESEGUITA IL 11/06/2026 ALLE 19.18 PAGAMENTO ONLINE",
+    "amount": -52.02,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-10T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 11/06/2026 ALLE 18.41 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-07T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 08/06/2026 ALLE 21.53 PAGAMENTO POS",
+    "amount": -8,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-07T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 08/06/2026 ALLE 13.45 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-07T22:00:00.000Z",
+    "desc": "ESSELUNGA RIPAMONTI 2- V.CARLO DE ANGELI 1 MILANO 20100 ITA ESEGUITA IL 08/06/2026 ALLE 13.32 PAGAMENTO POS",
+    "amount": -5.91,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-06T22:00:00.000Z",
+    "desc": "ENI 01833 FRAZ MAGGIANICO LECCO 23900 ITA ESEGUITA IL 07/06/2026 ALLE 14.31 PAGAMENTO POS",
+    "amount": -17.72,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-06T22:00:00.000Z",
+    "desc": "MC DONALD'S - LECCO VIA NAZARIO SAURO LECCO 23900 ITA ESEGUITA IL 07/06/2026 ALLE 13.26 PAGAMENTO POS",
+    "amount": -13,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-06T22:00:00.000Z",
+    "desc": "LA BOTTEGA DELLE VALLI VIA MAISETTI MEZZOLDO 24010 ITA ESEGUITA IL 07/06/2026 ALLE 10.41 PAGAMENTO POS",
+    "amount": -1.3,
+    "category": "Viaggi",
+    "emoji": "✈️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-05T22:00:00.000Z",
+    "desc": "MCDONALD'S VIA CURIEL 25 ROZZANO 20089 ITA ESEGUITA IL 06/06/2026 ALLE 13.05 PAGAMENTO POS",
+    "amount": -12.3,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-05T22:00:00.000Z",
+    "desc": "NOLOOP SRL VIA EUGENIO CURIEL,25 ROZZANO 20089 ITA ESEGUITA IL 06/06/2026 ALLE 12.58 PAGAMENTO POS",
+    "amount": -5,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-03T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 04/06/2026 ALLE 15.39 PAGAMENTO POS",
+    "amount": -15,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-02T22:00:00.000Z",
+    "desc": "I PARTENOPEI SRLS VIA MENABREA MILANO 20159 ITA ESEGUITA IL 03/06/2026 ALLE 23.28 PAGAMENTO POS",
+    "amount": -25.13,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-02T22:00:00.000Z",
+    "desc": "BRICOCENTER MILANO COR VLE CORSICA ANG.TERENZIO MILANO 20133 ITA ESEGUITA IL 03/06/2026 ALLE 13.12 PAGAMENTO POS",
+    "amount": -6.15,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-06-01T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 02/06/2026 ALLE 21.43 PAGAMENTO POS",
+    "amount": -7.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-31T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 01/06/2026 ALLE 18.55 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-31T22:00:00.000Z",
+    "desc": "ESSELUNGA RIPAMONTI 2- V.CARLO DE ANGELI 1 MILANO 20100 ITA ESEGUITA IL 01/06/2026 ALLE 13.41 PAGAMENTO POS",
+    "amount": -4.51,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-30T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 31/05/2026 ALLE 19.21 PAGAMENTO POS",
+    "amount": -17,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-30T22:00:00.000Z",
+    "desc": "LA CASCATA DI INVERNIZ VIA ROMA 16 NESSO 22020 ITA ESEGUITA IL 31/05/2026 ALLE 16.49 PAGAMENTO POS",
+    "amount": -5,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-30T22:00:00.000Z",
+    "desc": "STAZ.DI SERVIZIO ESSO VIA ANTONIO BRUSA ASSO 22033 ITA ESEGUITA IL 31/05/2026 ALLE 15.47 PAGAMENTO POS",
+    "amount": -14.17,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-30T22:00:00.000Z",
+    "desc": "MCDONALD'S VIALE PREALPI ERBA 22036 ITA ESEGUITA IL 31/05/2026 ALLE 13.19 PAGAMENTO POS",
+    "amount": -10.97,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "46080 BRESCIA - VIA GO V. GOLDON BRESCIA 25135 ITA ESEGUITA IL 30/05/2026 ALLE 20.00 PAGAMENTO POS",
+    "amount": -11.3,
+    "category": "Benzina",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "CANELLA MOTO SNC VIA QUINZANO 90 CASTEL MELLA 25030 ITA ESEGUITA IL 30/05/2026 ALLE 16.41 PAGAMENTO POS",
+    "amount": -250.79,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "SumUp *Cover hicham m Varese 21100 ITA ESEGUITA IL 30/05/2026 ALLE 13.33 PAGAMENTO POS",
+    "amount": -7,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "MCDONALD'S PANTIGLIATE VECCHIA PAULLESE 13 SNC PANTIGLIATE 20090 ITA ESEGUITA IL 30/05/2026 ALLE 13.02 PAGAMENTO POS",
+    "amount": -14.1,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-29T22:00:00.000Z",
+    "desc": "ACCADEMIA MILANESE VIA ADA NEGRI 9 VERMEZZO CON 20071 ITA ESEGUITA IL 30/05/2026 ALLE 11.43 PAGAMENTO POS",
+    "amount": -11.5,
+    "category": "Benzina",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-25T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 26/05/2026 ALLE 16.30 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-24T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 25/05/2026 ALLE 19.51 PAGAMENTO POS",
+    "amount": -11.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-21T22:00:00.000Z",
+    "desc": "ENI 02465 PIAZZALE BOLOGNA 35 MILANO 20139 ITA ESEGUITA IL 22/05/2026 ALLE 21.38 PAGAMENTO POS",
+    "amount": -14.58,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-14T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 15/05/2026 ALLE 13.53 PAGAMENTO POS",
+    "amount": -6,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-12T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 13/05/2026 ALLE 17.32 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-11T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 12/05/2026 ALLE 21.12 PAGAMENTO POS",
+    "amount": -6.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-09T22:00:00.000Z",
+    "desc": "Zettle_*Doppio Malto S Giovanni A. Amadeo 59 Milano 20134 ITA ESEGUITA IL 10/05/2026 ALLE 16.26 PAGAMENTO POS",
+    "amount": -18,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-08T22:00:00.000Z",
+    "desc": "STAFF ORIO 03 VIA POLA 11 MILANO 20100 ITA ESEGUITA IL 10/05/2026 ALLE 00.30 PAGAMENTO POS",
+    "amount": -12,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-08T22:00:00.000Z",
+    "desc": "BENGIO S.A.S. Via Cantu 20 Nardo 73048 ITA ESEGUITA IL 09/05/2026 ALLE 12.38 PAGAMENTO POS",
+    "amount": -48.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-06T22:00:00.000Z",
+    "desc": "SumUp *Lorenzo Modha Galatone 73044 ITA ESEGUITA IL 07/05/2026 ALLE 13.33 PAGAMENTO POS",
+    "amount": -17,
+    "category": "Sport & Benessere",
+    "emoji": "🏋️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-06T22:00:00.000Z",
+    "desc": "FARMACIA CAPUTO PANICO VIA ROMA 1 SANNICOLA 73017 ITA ESEGUITA IL 07/05/2026 ALLE 08.48 PAGAMENTO POS",
+    "amount": -12,
+    "category": "Salute & Farmacia",
+    "emoji": "💊",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-02T22:00:00.000Z",
+    "desc": "MC DONALD' S CORSO LODI 65 ANG VIA MASSARNI SNC MILANO 20139 ITA ESEGUITA IL 03/05/2026 ALLE 21.26 PAGAMENTO POS",
+    "amount": -11.2,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-02T22:00:00.000Z",
+    "desc": "GEII VIMODRONE STRADA PADANA SUPERIORE VIMODRONE 20055 ITA ESEGUITA IL 03/05/2026 ALLE 11.55 PAGAMENTO POS",
+    "amount": -13.67,
+    "category": "Benzina",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-05-02T22:00:00.000Z",
+    "desc": "SPIGA D?ORO PIAZZA GEREMIA BONOMELLI 4 MILANO MI 20139 ITA ESEGUITA IL 03/05/2026 ALLE 11.04 PAGAMENTO POS",
+    "amount": -19,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-30T22:00:00.000Z",
+    "desc": "46084 SAN DONATO VIA VIA MORANDI SAN DONATO MI 20097 ITA ESEGUITA IL 01/05/2026 ALLE 15.27 PAGAMENTO POS",
+    "amount": -10.08,
+    "category": "Benzina",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-30T22:00:00.000Z",
+    "desc": "MC DONALD' S CORSO LODI 65 ANG VIA MASSARNI SNC MILANO 20139 ITA ESEGUITA IL 01/05/2026 ALLE 14.37 PAGAMENTO POS",
+    "amount": -12.29,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-30T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 01/05/2026 ALLE 12.06 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-27T22:00:00.000Z",
+    "desc": "PIU'ME CORSO LODI 72 MILANO 20139 ITA ESEGUITA IL 28/04/2026 ALLE 09.09 PAGAMENTO POS",
+    "amount": -3.28,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-27T22:00:00.000Z",
+    "desc": "G.P. DI PAVESI GIANLUC CORSO LODI,90 4 MILANO 20139 ITA ESEGUITA IL 28/04/2026 ALLE 09.03 PAGAMENTO POS",
+    "amount": -7.9,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-26T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 27/04/2026 ALLE 21.44 PAGAMENTO POS",
+    "amount": -11.5,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-23T22:00:00.000Z",
+    "desc": "ENI 02465 PIAZZALE BOLOGNA 35 MILANO 20139 ITA ESEGUITA IL 24/04/2026 ALLE 13.21 PAGAMENTO POS",
+    "amount": -15.02,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-22T22:00:00.000Z",
+    "desc": "PRELIEVO ATM PRESSO BANCO BPM MILANO CSO LODI 83 MILANO 20139 ITA ESEGUITO IL 23/04/2026",
+    "amount": -250,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-17T22:00:00.000Z",
+    "desc": "S.B.ENTERPRICE SNC CORSO LODI,93 1 MILANO 20139 ITA ESEGUITA IL 18/04/2026 ALLE 20.34 PAGAMENTO POS",
+    "amount": -8.4,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-17T22:00:00.000Z",
+    "desc": "MOTO ABBIGLIAMENTO MIL VIA CARONCINI ALBERTO 1 MILANO 20137 ITA ESEGUITA IL 18/04/2026 ALLE 14.00 PAGAMENTO POS",
+    "amount": -49.45,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-17T22:00:00.000Z",
+    "desc": "ENI 02465 PIAZZALE BOLOGNA 35 MILANO 20139 ITA ESEGUITA IL 18/04/2026 ALLE 11.16 PAGAMENTO POS",
+    "amount": -15.18,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-16T22:00:00.000Z",
+    "desc": "CARNEVALI NADIA VIA BENACO 32 MILANO 20139 ITA ESEGUITA IL 17/04/2026 ALLE 13.48 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-16T22:00:00.000Z",
+    "desc": "McDonalds 38000680 MILANO 20135 ITA ESEGUITA IL 17/04/2026 ALLE 13.00 PAGAMENTO ONLINE",
+    "amount": -31.09,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-13T22:00:00.000Z",
+    "desc": "PIZZERIA BELLA NAPOLI VIA TAGLIAMENTO 5 MILANO 20139 ITA ESEGUITA IL 14/04/2026 ALLE 21.10 PAGAMENTO POS",
+    "amount": -10,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-12T22:00:00.000Z",
+    "desc": "PIZZIKOTTO MILANO SANT VIA LUIGI RUSSOLO SNC SN MILANO 20138 ITA ESEGUITA IL 13/04/2026 ALLE 22.42 PAGAMENTO POS",
+    "amount": -20.7,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-05T22:00:00.000Z",
+    "desc": "LA DEA DELLA FORTUNA D SFERRACAVALLI SANNICOLA 73017 ITA ESEGUITA IL 06/04/2026 ALLE 12.17 PAGAMENTO POS",
+    "amount": -8.8,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-05T22:00:00.000Z",
+    "desc": "CRAI VIA STAZIONE,33 SANNICOLA 73017 ITA ESEGUITA IL 06/04/2026 ALLE 12.11 PAGAMENTO POS",
+    "amount": -87.26,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-04-05T22:00:00.000Z",
+    "desc": "CONAD SUP.SANNICOLA STRADA STATALE 101 snc Y SANNICOLA 73017 ITA ESEGUITA IL 06/04/2026 ALLE 10.32 PAGAMENTO POS",
+    "amount": -54.48,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-31T22:00:00.000Z",
+    "desc": "DR.SSA DE TRANE SERENA VIA GIUSEPPE ORLANDO 35 NARDO' 73048 ITA ESEGUITA IL 01/04/2026 ALLE 18.14 PAGAMENTO POS",
+    "amount": -70,
+    "category": "Salute & Farmacia",
+    "emoji": "💊",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "CASA GUSTAVO S.R.L.S. VIA GALLIPOLI 48 A SNC GALATONE 73044 ITA ESEGUITA IL 28/03/2026 ALLE 23.47 PAGAMENTO POS",
+    "amount": -86,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "AUTOGRILL 0373 VIA AEROPORTO 13 ORIO AL SERIO 24050 ITA ESEGUITA IL 28/03/2026 ALLE 16.42 PAGAMENTO POS",
+    "amount": -3.6,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-21T23:00:00.000Z",
+    "desc": "ESSELUNGA RIPAMONTI 2- V.CARLO DE ANGELI 1 MILANO 20100 ITA ESEGUITA IL 22/03/2026 ALLE 13.53 PAGAMENTO POS",
+    "amount": -1.26,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-21T23:00:00.000Z",
+    "desc": "AKKADEMIA VIA CARLO RAVIZZA 1 MILANO 20100 ITA ESEGUITA IL 22/03/2026 ALLE 01.29 PAGAMENTO POS",
+    "amount": -8.5,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-20T23:00:00.000Z",
+    "desc": "ASSAJE VIA SANZIO RAFFAELLO 14 MILANO 20149 ITA ESEGUITA IL 21/03/2026 ALLE 23.49 PAGAMENTO POS",
+    "amount": -18.8,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-20T23:00:00.000Z",
+    "desc": "Zettle_*Doppio Malto S Giovanni A. Amadeo 59 Milano 20134 ITA ESEGUITA IL 21/03/2026 ALLE 14.11 PAGAMENTO POS",
+    "amount": -1.5,
+    "category": "Viaggi",
+    "emoji": "✈️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-20T23:00:00.000Z",
+    "desc": "EURORISTORO SRL VIA DEI PARTIGIANI SNC SESTO SAN GIO 20099 ITA ESEGUITA IL 21/03/2026 ALLE 11.30 PAGAMENTO POS",
+    "amount": -11.99,
+    "category": "Pizza o Simili",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "PIZZIKOTTO STRADA POMPONIO TORELLI PARMA 43123 ITA ESEGUITA IL 13/03/2026 ALLE 22.40 PAGAMENTO POS",
+    "amount": -68.2,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "McDonalds 38000498 ROZZANO 20089 ITA ESEGUITA IL 13/03/2026 ALLE 13.35 PAGAMENTO ONLINE",
+    "amount": -30.89,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-06T23:00:00.000Z",
+    "desc": "S.B.ENTERPRICE SNC CORSO LODI,93 1 MILANO 20139 ITA ESEGUITA IL 07/03/2026 ALLE 20.34 PAGAMENTO POS",
+    "amount": -9.4,
+    "category": "Cultura",
+    "emoji": "📚",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-03-06T23:00:00.000Z",
+    "desc": "BEP'S ROZZANO VIA GRANDI ROZZANO 20089 ITA ESEGUITA IL 07/03/2026 ALLE 15.23 PAGAMENTO POS",
+    "amount": -22.9,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-02-27T23:00:00.000Z",
+    "desc": "ENI 02465 PIAZZALE BOLOGNA 35 MILANO 20139 ITA ESEGUITA IL 28/02/2026 ALLE 11.41 PAGAMENTO POS",
+    "amount": -13.52,
+    "category": "Trasporti",
+    "emoji": "🚗",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-02-15T23:00:00.000Z",
+    "desc": "ALIEXPRESS.COM RUE DU LABORATOIRE 9 Luxembourg Luxembourg 1911 LUX ESEGUITA IL 16/02/2026 ALLE 10.30 PAGAMENTO ONLINE",
+    "amount": -17.44,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "BPR"
+  },
+  {
+    "date": "2026-02-05T23:00:00.000Z",
+    "desc": "IDEA SPOSA SRL VIALE DELLA RESISTENZA 1 SAN VITO DEI 72019 ITA ESEGUITA IL 06/02/2026 ALLE 12.15 PAGAMENTO POS",
+    "amount": -1400,
+    "category": "Aiuti",
+    "emoji": "🏷️",
+    "card": "BPR"
+  }
+]

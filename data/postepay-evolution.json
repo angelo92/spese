@@ -1,0 +1,691 @@
+[
+  {
+    "date": "2026-06-24T22:00:00.000Z",
+    "desc": "P2P Da ZIZZARI PAOLA per Amazon. Ricarica effettuata da PAOLA ZIZZARI per AMAZON",
+    "amount": 30,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-06-24T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMAZON* SY7YT1HK5 25/06/2026 16.23 LUXEMBOURG Op. 649724",
+    "amount": -34.78,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-06-23T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMAZON* 0Z41S6MB5 24/06/2026 01.19 LUXEMBOURG Op. 645879",
+    "amount": -11.99,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-20T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PICMOOD.COM 21/06/2026 04.12 MONTECHIARUGO Op. 647213",
+    "amount": -7.19,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-17T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMZN Mktp IT*BH3FO6MM5 18/06/2026 17.57 LUXEMBOURG Op. 641465",
+    "amount": -18.95,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-17T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMAZON* DJ1QH0CH5 18/06/2026 12.01 LUXEMBOURG Op. 640599",
+    "amount": -119.99,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-16T22:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-16T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -258,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-06-16T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon UFG*IE11O7U05 17/06/2026 01.35 MILAN Op. 648972",
+    "amount": -51.05,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-14T22:00:00.000Z",
+    "desc": "BONIFICO SEPA Da MANPOWER S.R.L. TRN 1101261630339439 UNCRITMM PER Emolumenti maggio 2026 EXPERIS S.r.l.",
+    "amount": 165.1,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-13T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Blink 14/06/2026 00.51 LUXEMBOURG Op. 641606",
+    "amount": -3,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-08T22:00:00.000Z",
+    "desc": "COMMISSIONE BONIFICO SEPA ISTANTANEO TRN BPPIITRRXXX CCTX00000338806563 A Paola Zizzari  PER regale per fidanzamento",
+    "amount": -1,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-08T22:00:00.000Z",
+    "desc": "BONIFICO SEPA ISTANTANEO TRN BPPIITRRXXX CCTX00000338806563 A Paola Zizzari  PER regale per fidanzamento per regale per fidanzamento",
+    "amount": -2000,
+    "category": "Aiuti",
+    "emoji": "🏷️",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-07T22:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ILIAD                CID.IT46ZZZ0000013970161009             MAN.ILIAD-cx9vto-1",
+    "amount": -24.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-07T22:00:00.000Z",
+    "desc": "Commissioni pagamento OPENAI *CHATGPT SU 08/06/2026 00.01 Op. 646742 USD 24,40 - CAMBIO 0,8672131",
+    "amount": -0.23,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-07T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce OPENAI *CHATGPT SUBSCR 08/06/2026 00.01 SAN FRANCISCO Op. 646742",
+    "amount": -21.16,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-06T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce ANTHROPIC* CLAUDE SUB 07/06/2026 11.14 SAN FRANCISCO Op. 641680",
+    "amount": -21.96,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-06T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce PICMOOD.LTD 07/06/2026 10.53 ST JULIANS Op. 649098",
+    "amount": -7.99,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-03T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMZN Mktp IT*N39KF3M64 04/06/2026 09.43 LUXEMBOURG Op. 649683",
+    "amount": -31.66,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-06-01T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMAZON* N35Q515I4 02/06/2026 21.15 LUXEMBOURG Op. 649966",
+    "amount": -15.67,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-27T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce STARLINK INTERNET 28/05/2026 13.16 Dublin Op. 648966",
+    "amount": -40,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-27T22:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ENEL ENERGIA S P A   CID.IT710020000006655971007             MAN.2C1071112515795T",
+    "amount": -133.93,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-27T22:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ENEL ENERGIA S P A   CID.IT710020000006655971007             MAN.2C1071112511482T",
+    "amount": -40.44,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "COMMISSIONI POSTAGIRO A Vincenzo Zizzari TRN EA26052703008617PO0513899999IT",
+    "amount": -0.5,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-26T22:00:00.000Z",
+    "desc": "POSTAGIRO                                      TA A Vincenzo Zizzari TRN EA26052703008617PO0513899999IT PER rimborso assicurazione",
+    "amount": -450,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-21T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon.it*NO52I4P84 22/05/2026 14.21 LUXEMBOURG Op. 633616",
+    "amount": -7.59,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-15T22:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-15T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-05-14T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon.it*NA1XV7PD4 15/05/2026 23.47 LUXEMBOURG Op. 630395",
+    "amount": -17.99,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-14T22:00:00.000Z",
+    "desc": "BONIFICO SEPA Da MANPOWER S.R.L. TRN 1101261340359327 UNCRITMM PER Emolumenti aprile 2026 EXPERIS S.r.l.",
+    "amount": 145,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-13T22:00:00.000Z",
+    "desc": "P2P Da MEZZI   GABRIELE per tonno. Ricarica effettuata da GABRIELE MEZZI per TONNO",
+    "amount": 10,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-13T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon.it*NA77A0FH4 14/05/2026 13.56 LUXEMBOURG Op. 636131",
+    "amount": -9.34,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-10T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMAZON* NH3J42H14 11/05/2026 12.30 LUXEMBOURG Op. 632488",
+    "amount": -29.99,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-10T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon UFG*NH4YA4ML4 11/05/2026 09.35 MILAN Op. 632838",
+    "amount": -61.51,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-07T22:00:00.000Z",
+    "desc": "Commissioni pagamento OPENAI *CHATGPT SU 08/05/2026 00.02 Op. 630921 USD 24,40 - CAMBIO 0,8516393",
+    "amount": -0.23,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-07T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce OPENAI *CHATGPT SUBSCR 08/05/2026 00.02 SAN FRANCISCO Op. 630921",
+    "amount": -20.78,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-06T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce CLAUDE.AI SUBSCRIPTION 07/05/2026 11.17 SAN FRANCISCO Op. 638248",
+    "amount": -21.96,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-05T22:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ILIAD                CID.IT46ZZZ0000013970161009             MAN.ILIAD-cx9vto-1",
+    "amount": -24.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-03T22:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-05-03T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-27T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce STARLINK INTERNET 28/04/2026 13.05 Dublin Op. 009042",
+    "amount": -40,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-27T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMZN Mktp IT*NN5YT71H4 28/04/2026 08.27 LUXEMBOURG Op. 632100",
+    "amount": -2.23,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-23T22:00:00.000Z",
+    "desc": "P2P Da MEZZI GABRIELE per caffe. Ricarica effettuata da GABRIELE MEZZI per CAFFE",
+    "amount": 24,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-15T22:00:00.000Z",
+    "desc": "COMMISSIONI BONIFICO A La Solidarieta Cooperativa Inquilin TRN EA26041659246904480513899999IT",
+    "amount": -1,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-15T22:00:00.000Z",
+    "desc": "BONIFICO SEPA A La Solidarieta Cooperativa Inquilin TRN EA26041659246904480513899999IT PER fattura numero 260000136",
+    "amount": -1780.41,
+    "category": "Supermercati",
+    "emoji": "🛒",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-14T22:00:00.000Z",
+    "desc": "BONIFICO SEPA Da MANPOWER S.R.L. TRN 1101261040394548 UNCRITMM PER Emolumenti marzo 2026 EXPERIS S.r.l.",
+    "amount": 145,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-12T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon UFG*NW95F6FT4 13/04/2026 12.32 MILAN Op. 621952",
+    "amount": -31.71,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-08T22:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ILIAD                CID.IT46ZZZ0000013970161009             MAN.ILIAD-cx9vto-1",
+    "amount": -24.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-07T22:00:00.000Z",
+    "desc": "P2P Da MEZZI GABRIELE per amazon. Ricarica effettuata da GABRIELE MEZZI per AMAZON",
+    "amount": 22,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-07T22:00:00.000Z",
+    "desc": "Commissioni pagamento OPENAI *CHATGPT SU 08/04/2026 00.00 Op. 627568 USD 24,40 - CAMBIO 0,8680328",
+    "amount": -0.23,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-07T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce OPENAI *CHATGPT SUBSCR 08/04/2026 SAN FRANCISCO Op. 627568",
+    "amount": -21.18,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-06T22:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-06T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -250,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-06T22:00:00.000Z",
+    "desc": "Pagamento E-Commerce CLAUDE.AI SUBSCRIPTION 07/04/2026 11.16 SAN FRANCISCO Op. 620517",
+    "amount": -21.96,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-05T22:00:00.000Z",
+    "desc": "P2P Da ZIZZARI PAOLA per pasquetta Gabriele. Ricarica effettuata da PAOLA ZIZZARI per PASQUETTA GABRIELE",
+    "amount": 13,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-04-03T22:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-03T22:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-04-01T22:00:00.000Z",
+    "desc": "P2P Da MEZZI GABRIELE per serata giovedi. Ricarica effettuata da GABRIELE MEZZI per SERATA GIOVEDI",
+    "amount": 14,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-31T22:00:00.000Z",
+    "desc": "P2P Da MEZZI   GABRIELE per capsule lavastoviglie. Ricarica effettuata da GABRIELE MEZZI per CAPSULE LAVASTOVIGLIE",
+    "amount": 22,
+    "category": "Casa",
+    "emoji": "🏠",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-29T22:00:00.000Z",
+    "desc": "P2P Da MURRONE CHIARA per pizze. Ricarica effettuata da CHIARA MURRONE per PIZZE",
+    "amount": 8,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-29T22:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ENEL ENERGIA S P A   CID.IT710020000006655971007             MAN.2C1071112511482T",
+    "amount": -41.18,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-28T23:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-03-28T23:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -150,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-03-27T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce STARLINK INTERNET 28/03/2026 13.25 Dublin Op. 623492",
+    "amount": -40,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-22T23:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ENEL ENERGIA S P A   CID.IT710020000006655971007             MAN.2C1071112515795T",
+    "amount": -131.06,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-14T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce AMAZON* 5Q5ZE6CO5 15/03/2026 19.55 LUXEMBOURG Op. 628594",
+    "amount": -9,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-13T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce Blink 14/03/2026 LUXEMBOURG Op. 619877",
+    "amount": -3,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce Blink 13/03/2026 23.24 LUXEMBOURG Op. 614885",
+    "amount": -3,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "P2P Da MEZZI   GABRIELE per spezie. Ricarica effettuata da GABRIELE MEZZI per SPEZIE",
+    "amount": 6,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce WWW.AMAZON.* QZ76T2RH5 13/03/2026 12.26 LUXEMBOURG Op. 617825",
+    "amount": -5.22,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-12T23:00:00.000Z",
+    "desc": "BONIFICO SEPA Da MANPOWER S.R.L. TRN 1101260710059806 UNCRITMM PER Emolumenti febbraio 2026 EXPERIS S.r.l.",
+    "amount": 145,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-11T23:00:00.000Z",
+    "desc": "COMMISSIONI RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -1,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-03-11T23:00:00.000Z",
+    "desc": "RICARICA POSTEPAY A ANGELO ZIZZARI per spesa",
+    "amount": -200,
+    "category": "Altro",
+    "emoji": "📦",
+    "card": "POSTEPAY EVOLUTION",
+    "excluded": true
+  },
+  {
+    "date": "2026-03-07T23:00:00.000Z",
+    "desc": "P2P Da MEZZI GABRIELE per pallone. Ricarica effettuata da GABRIELE MEZZI per PALLONE",
+    "amount": 20,
+    "category": "Ristoranti & Bar",
+    "emoji": "🍕",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-06T23:00:00.000Z",
+    "desc": "Commissioni pagamento OPENAI *CHATGPT SU 07/03/2026 23.02 Op. 611104 USD 24,40 - CAMBIO 0,8663934",
+    "amount": -0.23,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-06T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce OPENAI *CHATGPT SUBSCR 07/03/2026 23.02 SAN FRANCISCO Op. 611104",
+    "amount": -21.14,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-06T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce CLAUDE.AI SUBSCRIPTION 07/03/2026 00.13 SAN FRANCISCO Op. 615076",
+    "amount": -21.96,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-05T23:00:00.000Z",
+    "desc": "COMMISSIONI BONIFICO A TRIANNI SRL TRN EA26030616792352480513899999IT",
+    "amount": -1,
+    "category": "Accrediti",
+    "emoji": "💰",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-05T23:00:00.000Z",
+    "desc": "BONIFICO SEPA A TRIANNI SRL TRN EA26030616792352480513899999IT PER polizza 326834381 targa FK38994",
+    "amount": -413,
+    "category": "Moto",
+    "emoji": "🏷️",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-05T23:00:00.000Z",
+    "desc": "DOMICILIAZIONE (ADDEBITO DIRETTO SEPA) ILIAD                CID.IT46ZZZ0000013970161009             MAN.ILIAD-cx9vto-1",
+    "amount": -24.99,
+    "category": "Abbonamenti",
+    "emoji": "📱",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-03T23:00:00.000Z",
+    "desc": "Pagamento E-Commerce Amazon.it*101089CB5 04/03/2026 02.08 LUXEMBOURG Op. 611316",
+    "amount": -7.18,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  },
+  {
+    "date": "2026-03-01T23:00:00.000Z",
+    "desc": "Pagamento con codice QR PACCO WEB 02/03/2026 10.35 Op. 612982",
+    "amount": -6.65,
+    "category": "Shopping",
+    "emoji": "👗",
+    "card": "POSTEPAY EVOLUTION"
+  }
+]
